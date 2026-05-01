@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Note Management Application">
+    <title>{% block title %}Notes{% endblock %}</title>
+    
+    <!-- Link to CSS stylesheets -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <header>
+        <!-- Navigation bar can go here -->
+    </header>
+    
+    <main>
+        {% block body %}
+        {% endblock %}
+    </main>
+    
+    <footer>
+        <!-- Footer content can go here -->
+    </footer>
+    
+    <!-- JavaScript files -->
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

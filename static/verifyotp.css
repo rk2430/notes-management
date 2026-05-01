@@ -1,0 +1,73 @@
+/* -------- VERIFY OTP CONTAINER -------- */
+.verifyotp-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 360px;
+    width: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* -------- TITLE -------- */
+.verifyotp-container h2 {
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+
+/* -------- INFO TEXT -------- */
+.verifyotp-container p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* -------- INPUT -------- */
+.verifyotp-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* -------- BUTTON -------- */
+.verifyotp-container button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 10px;
+    background: #9b59b6;
+    color: white;
+    border: none;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.verifyotp-container button:hover {
+    background: #8e44ad;
+}
+
+/* -------- MESSAGE -------- */
+.flash-danger {
+    color: red;
+    margin-bottom: 10px;
+}
+
+.flash-success {
+    color: green;
+    margin-bottom: 10px;
+}
+
+/* -------- LINK -------- */
+.verifyotp-container a {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #3498db;
+    text-decoration: none;
+}
+
+.verifyotp-container a:hover {
+    text-decoration: underline;
+}

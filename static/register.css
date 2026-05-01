@@ -1,0 +1,61 @@
+/* -------- REGISTER CONTAINER -------- */
+.register-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 380px;
+    width: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* -------- TITLE -------- */
+.register-container h2 {
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+
+/* -------- INPUT -------- */
+.register-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* -------- BUTTON -------- */
+.register-container button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background: #2980b9;
+}
+
+/* -------- LINKS -------- */
+.register-container a {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #3498db;
+    text-decoration: none;
+}
+
+.register-container a:hover {
+    text-decoration: underline;
+}
+
+/* -------- MESSAGE -------- */
+.register-message {
+    color: red;
+    margin-bottom: 10px;
+}

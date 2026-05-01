@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Verify OTP{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='verify_password.css') }}">
+{% endblock %}
+
+{% block body %}
+<div class="verify-container">
+    <h2>Verify OTP</h2>
+    <p>Enter the OTP sent to your registered email</p>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for category, message in messages %}
+        <p class="flash-{{ category }}">{{ message }}</p>
+      {% endfor %}
+    {% endwith %}
+
+    <form method="POST">
+        <input type="number" name="otp" placeholder="Enter OTP" required>
+        <button type="submit">Verify OTP</button>
+    </form>
+
+    <a href="{{ url_for('login') }}">Back to Login</a>
+</div>
+{% endblock %}
